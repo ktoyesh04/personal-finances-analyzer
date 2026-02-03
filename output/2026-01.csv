@@ -1,0 +1,11 @@
+date,description,amount,category,subcategory,payment_mode,source_file
+2026-01-01,milkman,200.0,food,milk,cash,2026-01.txt
+2026-01-01,swiggy dinner,450.0,food,swiggy,upi,2026-01.txt
+2026-01-15,electricity bill,980.0,utilities,electricity,unknown,2026-01.txt
+2026-01-01,metro recharge,300.0,transport,metro,unknown,2026-01.txt
+2026-01-01,petrol,1200.0,transport,petrol,card,2026-01.txt
+2026-01-01,blinkit groceries,860.0,food,groceries,unknown,2026-01.txt
+2026-01-01,health insurance premium,1800.0,investment,insurance,unknown,2026-01.txt
+2026-01-01,sip hdfc,5000.0,investment,sip,unknown,2026-01.txt
+2026-01-01,movie tickets,650.0,entertainment,movie,card,2026-01.txt
+2026-01-01,sent money to friend,1000.0,transfer,sent,upi,2026-01.txt

@@ -1,0 +1,148 @@
+category:
+  food:
+    keywords:
+      - food
+      - grocery
+      - groceries
+      - milk
+      - vegetables
+      - fruits
+      - restaurant
+      - hotel
+      - cafe
+      - snacks
+      - snack
+      - dessert
+      - sweets
+      - bakery
+      - swiggy
+      - zomato
+      - blinkit
+      - zepto
+      - instamart
+
+  transport:
+    keywords:
+      - transport
+      - metro
+      - bus
+      - auto
+      - cab
+      - taxi
+      - ola
+      - uber
+      - rapido
+      - fuel
+      - petrol
+      - diesel
+      - cng
+      - parking
+      - toll
+
+  investment:
+    keywords:
+      - investment
+      - invest
+      - sip
+      - fd
+      - rd
+      - equity
+      - stock
+      - shares
+      - mutual
+      - fund
+      - zerodha
+      - groww
+      - angel
+      - insurance
+      - premium
+      - term
+      - policy
+      - nps
+      - ppf
+      - epf
+
+  utilities:
+    keywords:
+      - electricity
+      - power
+      - water
+      - gas
+      - cylinder
+      - broadband
+      - internet
+      - wifi
+      - recharge
+      - mobile
+      - dth
+
+  shopping:
+    keywords:
+      - shopping
+      - clothes
+      - clothing
+      - footwear
+      - shoes
+      - apparel
+      - electronics
+      - gadget
+      - amazon
+      - flipkart
+      - myntra
+      - ajio
+
+  health:
+    keywords:
+      - hospital
+      - doctor
+      - clinic
+      - medical
+      - medicine
+      - pharmacy
+      - lab
+      - test
+      - health
+      - gym
+      - fitness
+
+  transfer:
+    keywords:
+      - transfer
+      - sent
+      - send
+      - received
+      - repay
+      - repayment
+      - loan
+      - lend
+      - lent
+      - friend
+      - family
+      - self
+
+  rent:
+    keywords:
+      - rent
+      - house rent
+      - room rent
+      - pg
+      - lease
+
+  entertainment:
+    keywords:
+      - movie
+      - cinema
+      - theatre
+      - ott
+      - netflix
+      - prime
+      - hotstar
+      - spotify
+      - youtube
+      - game
+      - gaming
+      - concert
+      - event
+
+  other:
+    keywords: []
